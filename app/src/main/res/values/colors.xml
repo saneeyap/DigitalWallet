@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Theme / Branding Colors -->
+    <color name="primary">#1E88E5</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="color_accent">#00ACC1</color>
+
+    <!-- Income & Expense Specific Colors -->
+    <color name="income_green">#2E7D32</color>
+    <color name="income_bg">#E8F5E9</color>
+    <color name="expense_red">#C62828</color>
+    <color name="expense_bg">#FFEBEE</color>
+
+    <!-- Neutral & UI Colors -->
+    <color name="bg_light">#F5F5F5</color>
+    <color name="card_surface">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider_color">#E0E0E0</color>
+</resources>

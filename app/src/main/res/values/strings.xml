@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Digital Wallet Tracker</string>
+    <string name="dashboard_title">Digital Wallet Tracker</string>
+    <string name="current_balance">Current Wallet Balance</string>
+    <string name="total_income">Total Income</string>
+    <string name="total_expense">Total Expenses</string>
+    <string name="all_transactions">All Transactions</string>
+    <string name="no_transactions">No transactions available.</string>
+    <string name="add_transaction">Add Transaction</string>
+    <string name="monthly_report">Monthly Report</string>
+
+    <!-- Form Labels -->
+    <string name="transaction_type">Transaction Type</string>
+    <string name="income">Income</string>
+    <string name="expense">Expense</string>
+    <string name="title_label">Title</string>
+    <string name="amount_label">Amount</string>
+    <string name="category_label">Category</string>
+    <string name="date_label">Date</string>
+    <string name="notes_label">Notes</string>
+    <string name="notes_optional">Notes (Optional)</string>
+
+    <!-- Button Labels -->
+    <string name="save">Save</string>
+    <string name="clear">Clear</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="update">Update Transaction</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Details -->
+    <string name="transaction_details">Transaction Details</string>
+    <string name="edit_transaction">Edit Transaction</string>
+    <string name="no_notes">No additional notes.</string>
+    <string name="delete_confirm_title">Delete Transaction</string>
+    <string name="delete_confirm_msg">Are you sure you want to delete this transaction?</string>
+
+    <!-- Monthly Report -->
+    <string name="select_month">Select Month</string>
+    <string name="select_year">Select Year</string>
+    <string name="remaining_balance">Remaining Balance</string>
+    <string name="monthly_summary">Monthly Financial Summary</string>
+
+    <!-- Category Defaults -->
+    <string-array name="income_categories">
+        <item>Salary</item>
+        <item>Business</item>
+        <item>Freelance</item>
+        <item>Investment</item>
+        <item>Gift</item>
+        <item>Other Income</item>
+    </string-array>
+
+    <string-array name="expense_categories">
+        <item>Food &amp; Dining</item>
+        <item>Groceries</item>
+        <item>Rent &amp; Bills</item>
+        <item>Shopping</item>
+        <item>Transportation</item>
+        <item>Entertainment</item>
+        <item>Health &amp; Fitness</item>
+        <item>Education</item>
+        <item>Other Expense</item>
+    </string-array>
+
+    <string-array name="months_array">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+</resources>
